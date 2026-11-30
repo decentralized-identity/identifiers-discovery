@@ -80,8 +80,7 @@ to other technologies.
 3. Agenda creation/review/prioritization
 4. Status of ID WG and DID Methods work item
 5. TPAC Hot Takes with Juan, Dylan, Markus?
-6. TBD
-7. Other topics?
+6. Other topics?
 
 ## Meeting - 16 November 2026 - (1400 ET)
 
