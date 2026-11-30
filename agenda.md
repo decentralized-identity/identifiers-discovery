@@ -37,7 +37,7 @@ dedicated to individual work items. Any work item lead can organize Work Item
 Calls about their work item.
 
 <details>
-<summary> DID Methods Work Item Call - <b>Every second Monday 1400 UTC</b></summary>
+<summary> DID Methods Work Item Call - <b>Every second Monday 1500 CET/CEST</b></summary>
 
 <br>This biweekly Work Item Call is dedicated to the
 [DID Methods](https://github.com/decentralized-identity/did-methods/) work item.
