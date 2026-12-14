@@ -73,6 +73,14 @@ to other technologies.
 
 </details>
 
+## Meeting - 14 December 2026 - (1400 ET)
+
+1. Welcome and introductions
+2. [ID WG participation tracking](https://docs.google.com/spreadsheets/u/1/d/12hFa574v5PRrKfzIKMgDTjxuU6lvtBhrmLspfKkN4oE/edit#gid=1245330243)
+3. Agenda creation/review/prioritization
+4. TBD
+5. Other topics?
+
 ## Meeting - 30 November 2026 - (1400 ET)
 
 1. Welcome and introductions
